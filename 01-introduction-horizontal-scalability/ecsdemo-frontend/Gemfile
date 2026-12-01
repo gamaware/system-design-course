@@ -15,4 +15,4 @@ gem 'railties', rails_version
 gem 'propshaft', '~> 1.3'
 
 # Application server used by `rails server`.
-gem 'puma', '~> 8.0'
+gem 'puma', '~> 8.1'
