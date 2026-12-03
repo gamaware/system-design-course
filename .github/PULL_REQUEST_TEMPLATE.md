@@ -23,6 +23,7 @@ Brief description of what this PR changes and why.
 - [ ] `15-serverless`
 - [ ] `16-artificial-intelligence`
 - [ ] `17-containers`
+- [ ] `18-game-server-hosting`
 - [ ] Repository config / CI / docs
 
 ## Type of Change
