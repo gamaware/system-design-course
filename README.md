@@ -14,8 +14,12 @@ Course materials and demos for Scalable Systems Design.
 
 ### Canvas equivalence
 
-The folders follow the order of the topics, while Canvas numbers labs in the order they are
-due. Use this table to find the folder for each Canvas item.
+The repository numbers folders by topic, while Canvas numbers each evaluation (lab, activity) in the
+order it is due. Folders keep their names when Canvas renumbers, so links from Canvas and from your
+own repositories keep working. Files and diagrams inside a folder use the folder number ("Lab 17" in
+`17-containers`); the Canvas number is the one in the **In Canvas** note at the top of each folder
+README and in this table. Name your report with the Canvas number. Use this table to find the folder
+for each Canvas item.
 
 | Folder | Canvas module | Canvas item |
 | --- | --- | --- |
@@ -32,9 +36,9 @@ due. Use this table to find the folder for each Canvas item.
 | [11](./11-caching) | Módulo 10: Caché y CDN | 🧪 Lab 8 |
 | [12](./12-proxies) | Módulo 11: Proxies | 🧪 Lab 9 |
 | [13](./13-solutions-architecture) | Módulo 14: Arquitectura de Soluciones | Actividad 10 (in class) |
-| [14](./14-distributed-messaging) | Módulo 13: Sistema de Mensajería Distribuida | Optional (no lab report) |
-| [15](./15-serverless) | Módulo 15: Serverless | 🧪 Lab 11 |
-| [16](./16-artificial-intelligence) | Módulo 16: Inteligencia Artificial | Coming soon |
+| [14](./14-distributed-messaging) | Módulo 13: Sistema de Mensajería Distribuida | 🧪 Lab 11 |
+| [15](./15-serverless) | Módulo 15: Serverless | 🧪 Lab 12 (optional, extra points) |
+| [16](./16-artificial-intelligence) | Módulo 16: Inteligencia Artificial | Resources only (no lab) |
 | [17](./17-containers) | Módulo 12: Contenedores | 🧪 Lab 10 |
 | [18](./18-game-server-hosting) | Módulo 12: Contenedores | 🎮 Actividad 9 (in class) |
 

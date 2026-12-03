@@ -3,12 +3,13 @@
 > **Coming Soon**
 >
 > **In Canvas:** this folder is **Módulo 16: Inteligencia Artificial** (the repository numbers
-> folders by topic). Full mapping: [Canvas equivalence](../README.md#canvas-equivalence).
+> folders by topic). The module has resources only, with no lab or lab report. Full mapping:
+> [Canvas equivalence](../README.md#canvas-equivalence).
 
 ## Topics Covered
 
 - AI systems design and infrastructure
-- Lab content to be defined.
+- No lab: in Canvas this module has resources only.
 
 ## Status
 
