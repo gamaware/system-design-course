@@ -5,10 +5,10 @@
 ![Python](https://img.shields.io/badge/Python-%233776AB.svg?style=for-the-badge&logo=python&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-%232496ED.svg?style=for-the-badge&logo=docker&logoColor=white)
 
-> **In Canvas:** this folder is **🧪 Lab 11** in **Módulo 15: Serverless**.
-> The repository numbers folders by topic, so "Lab 15" in these files and diagrams means this same
-> lab. Name your report `ApellidoPaterno_ApellidoMaterno_Lab11.pdf`. Full mapping: [Canvas
-> equivalence](../README.md#canvas-equivalence).
+> **In Canvas:** this folder is **🧪 Lab 12** in **Módulo 15: Serverless**. It is optional and gives
+> extra points. The repository numbers folders by topic, so "Lab 15" in these files and diagrams
+> means this same lab. Name your report `ApellidoPaterno_ApellidoMaterno_Lab12.pdf`. Full mapping:
+> [Canvas equivalence](../README.md#canvas-equivalence).
 
 ## Overview
 
@@ -221,9 +221,9 @@ queues in front of the function and back-pressure from throttling keep the downs
 alive.
 
 **Connection to earlier labs:** The queue, the dead letter queue and the idempotent consumer of
-Lab 14 reappear here, managed by the cloud. The cache-aside pattern of Lab 11 is how a warm
+Lab 14 reappear here, managed by the cloud. The cache-aside pattern of Lab 11 (`11-caching`) is how a warm
 environment reuses data between invocations, with the same staleness risks. The containers of this
-lab are the packaging format of Module 17.
+lab are the packaging format of `17-containers`.
 
 ## Conclusions
 
