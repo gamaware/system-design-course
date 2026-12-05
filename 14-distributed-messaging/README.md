@@ -4,8 +4,9 @@
 ![Python](https://img.shields.io/badge/Python-%233776AB.svg?style=for-the-badge&logo=python&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-%232496ED.svg?style=for-the-badge&logo=docker&logoColor=white)
 
-> **In Canvas:** this folder belongs to **Módulo 13: Sistema de Mensajería Distribuida** and is
-> optional. It has no lab report in Canvas. Full mapping: [Canvas
+> **In Canvas:** this folder is **🧪 Lab 11** in **Módulo 13: Sistema de Mensajería Distribuida**.
+> The repository numbers folders by topic, so "Lab 14" in these files and diagrams means this same
+> lab. Name your report `ApellidoPaterno_ApellidoMaterno_Lab11.pdf`. Full mapping: [Canvas
 > equivalence](../README.md#canvas-equivalence).
 
 ## Overview
@@ -229,7 +230,7 @@ most of that rate without giving up the guarantee.
 synchronous requests across servers; competing consumers spread
 asynchronous work the same way, but pull instead of push. The
 replication and failover ideas of Lab 05 reappear in quorum queues. The
-write-back cache of Lab 11 is a queue in disguise: it accepts writes now
+write-back cache of Lab 11 (`11-caching`) is a queue in disguise: it accepts writes now
 and persists them later, with the same risk of loss if it fails before
 flushing.
 
