@@ -16,7 +16,7 @@ core technologies.
 - **Primary cloud provider**: AWS (EC2, ECS, Lambda, S3, CloudFront, Route 53).
 - **Secondary cloud provider**: Azure (introduced for multi-cloud awareness).
 - **Operating system**: Amazon Linux 2023 as the default EC2 AMI for labs.
-- **Containerization**: Docker and Kubernetes for modules 01 and 16.
+- **Containerization**: Docker and Kubernetes for folders 01, 17 and 18.
 - **Scripting**: Bash scripts for lab setup and automation; Python for application-level code.
 - **Lab tools by module**:
   - Load balancing: HAProxy
